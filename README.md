@@ -16,7 +16,7 @@
 
 I build AI/ML systems with an emphasis on **correctness**, **measurable performance**, and **observability** — from a Rust natural-sort library with **35/50 exact behavioral matches; 15 documented differences** to Python's `natsort`, to an LLM evaluation framework with multi-dimensional trust scoring, to governed AI instruction orchestration and cost-aware anomaly detection.
 
-B.Tech CS (Madurai) · 3+ years building across systems, ML engineering, and backend · Port Mortem 2026 finalist · OpenEnv Hackathon participant.
+B.E CSE (Madurai) · 3+ years building across systems, ML engineering, and backend · Port Mortem 2026 finalist · OpenEnv Hackathon participant.
 
 ## Toolbox
 
