@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://aathish14.github.io/portfolio/"><strong>▶ Visit the live portfolio →</strong></a>
+  <a href="https://aathish14.github.io/portfolio/"><img src="https://raw.githubusercontent.com/Aathish14/Aathish14/main/assets/portfolio-cta.svg?v=1" alt="PRESS START — visit the live portfolio" width="760"></a>
 </p>
 
 ---
